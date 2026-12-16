@@ -1,27 +1,21 @@
-# Debutron Lab
+# Debutron
 
-### The Launchpad for Innovators
+**Applied AI research, built into software.**
 
-## Who We Are
+Debutron is a small research group and product studio. We study how AI systems behave, build products on what holds up, and teach the methods.
 
-**Debutron Lab** is a research and talent development institution dedicated to driving innovation in the financial and technology sectors. Our mission is to provide cutting-edge, data-informed insights to businesses while cultivating the next generation of African innovators.
+- **Debutron Lab**: applied AI research and evaluation
+- **Debutron Academy**: practical training for people building with AI
+- **Debutron Hub**: systems and workspace you can come in and use
+- **ProctorMint**: our first platform, in development
 
-Our vision is to be a leading research and educational hub where African talent solves global challenges and competes on the world stage.
+## Work with us
 
-## What We Do
+We welcome collaborators, interns and fellows. Read more at [DOMAIN]/careers or write to [EMAIL].
 
-We specialize in the convergence of finance and technology, with a primary focus on:
+## Follow us
 
-* **Data Science & AI:** Developing advanced predictive analytics, custom financial models, and AI-driven solutions.
-
-* **Cybersecurity:** Offering specialized services in ethical hacking, penetration testing, and vulnerability assessments.
-
-* **UI/UX Research:** Conducting in-depth user behavior analysis and usability testing to create seamless user experiences.
-
-## Our Repositories
-
-This organization contains a range of projects, from internal tools to open-source contributions. Explore our repositories to see examples of our work in data science, AI, and cybersecurity. We are committed to transparency and collaboration.
-
-## Get in Touch
-
-For business inquiries, collaborations, or partnership opportunities, please reach out to us at our official email address: **debutronlab@gmail.com**.
+[![Website](https://img.shields.io/badge/Website-0C1426?style=for-the-badge&logo=googlechrome&logoColor=D4AF37)](https://[DOMAIN])
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0C1426?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/company/[HANDLE])
+[![X](https://img.shields.io/badge/X-0C1426?style=for-the-badge&logo=x&logoColor=D4AF37)](https://x.com/[HANDLE])
+[![YouTube](https://img.shields.io/badge/YouTube-0C1426?style=for-the-badge&logo=youtube&logoColor=D4AF37)](https://www.youtube.com/@[HANDLE])
